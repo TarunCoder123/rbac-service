@@ -1,0 +1,45 @@
+# Binaries
+rbac-service
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary and coverage
+*.test
+*.out
+coverage.html
+coverage.txt
+
+# Go build cache
+/vendor/
+
+# Environment and secrets
+.env
+.env.*
+*.local
+config/local.*
+config/*.local.*
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# GeoIP databases
+*.mmdb
+
+# Air live reload
+tmp/
+.air.toml
